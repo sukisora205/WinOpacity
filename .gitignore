@@ -1,0 +1,16 @@
+# 构建输出
+dist/
+bin/
+obj/
+
+# 工具与备份（不随仓库分发）
+tools/
+backups/
+*.bak
+*.user
+.vs/
+
+# 截图 / 临时文件
+shots/
+*.tmp
+*.log
