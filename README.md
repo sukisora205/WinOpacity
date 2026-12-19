@@ -119,7 +119,7 @@ WinOpacity.exe --quit                         退出并恢复全部窗口
 
 ## 说明
 
-- 本仓库的 1.14.6 源码源于 WinOpacity 1.14.2（由程序集反编译得到）的整理与后续维护。如果你是该软件的原作者并希望调整署名或授权方式，欢迎通过 Issue 联系。
+- 本仓库的 1.14.6 源码源于 WinOpacity 1.14.2（由程序集反编译得到）的整理与后续维护。春日野穹天下第一。
 - 使用中遇到问题或有建议，欢迎提 [Issue](https://github.com/sukisora205/WinOpacity/issues)。
 
 ## 许可
